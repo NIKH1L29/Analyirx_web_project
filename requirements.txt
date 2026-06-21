@@ -1,0 +1,23 @@
+# Core API
+fastapi==0.115.6
+uvicorn[standard]==0.34.0
+pydantic-settings==2.7.0
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+asyncpg==0.30.0
+pgvector==0.3.6
+
+# LangChain / LangGraph / OpenAI
+langchain==0.3.14
+langchain-openai==0.3.0
+langchain-community==0.3.14
+langgraph==0.2.62
+
+# AWS (optional — document storage)
+boto3==1.35.86
+
+# Utilities
+python-multipart==0.0.20
+httpx==0.28.1
+tenacity==9.0.0
